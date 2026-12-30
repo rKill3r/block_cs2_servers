@@ -1,0 +1,6 @@
+# Built by build_exe.py
+dist/
+*.exe
+*.7z
+
+__pycache__/
