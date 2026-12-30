@@ -2,6 +2,8 @@
 
 A small Windows app that blocks Counter-Strike 2 server regions you don't want to play on, using Windows Firewall.
 
+![The app, with cities grouped by region, their pings, and a few cities blocked](screenshot.png)
+
 - Block or unblock single cities, whole regions, or everything
 - See your ping to every unblocked city
 - Always uses Valve's current server list, downloaded each time the app opens
